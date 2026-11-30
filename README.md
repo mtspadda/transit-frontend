@@ -71,3 +71,9 @@ src/
 
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 - Transport data from the [National Transport Authority](https://www.nationaltransport.ie/) through [Transport for Ireland](https://www.transportforireland.ie/) open data.
+
+
+## Next up
+
+- Stop number search;
+- Bus route through the map;
